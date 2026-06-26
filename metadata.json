@@ -1,0 +1,6 @@
+{
+  "name": "QuizVerse AI",
+  "description": "The Ultimate Interactive Quiz Platform with rich animations, analytics, and achievements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
